@@ -52,21 +52,21 @@ You could then use the shapeRecords method like this:
 
 Here’s how it works.
 
-The shapeRecords() method returns a list.
+The **shapeRecords()** method returns a list.
 
-Each entry in that list is a ShapeRecord object instance.
+Each entry in that list is a **ShapeRecord** object instance.
 
-A ShapeRecord object has two attributes: shape, record
+A ShapeRecord object has two attributes: **shape**, **record**
 
-A ShapeRecord.record contains a simple list of the attributes.
+A **ShapeRecord.record** contains a simple list of the attributes.
 
-A ShapeRecord.shape contains a _Shape object instance.
+A **ShapeRecord.shape** contains a **_Shape** object instance.
 
-A _Shape object has, at a minimum, two attributes: shapeType, points
+A _Shape object has, at a minimum, two attributes: **shapeType**, **points**
 
 If the _Shape instance contains a polygon a “parts” attribute will appear.
 This attribute contains the index in the point list of the beginning of a
-“part”. Parts let you store multiple shapes in a single record. _
+**“part”**. Parts let you store multiple shapes in a single record.
 
 The shapeType attribute provides a number telling you if the shapefile is a
 point, polygon, line, etc. file. These constants are listed in the shapefile
