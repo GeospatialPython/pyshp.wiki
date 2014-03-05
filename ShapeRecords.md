@@ -54,15 +54,15 @@ Here’s how it works.
 
 The shapeRecords() method returns a list.
 
-Each entry in that list is a _ShapeRecord object instance. _
+Each entry in that list is a ShapeRecord object instance.
 
-A _ShapeRecord object has two attributes: shape, record _
+A ShapeRecord object has two attributes: shape, record
 
-_ShapeRecord.record contains a simple list of the attributes. _
+A ShapeRecord.record contains a simple list of the attributes.
 
-_ShapeRecord.shape contains a _Shape object instance.
+A ShapeRecord.shape contains a _Shape object instance.
 
-A _Shape object has, at a minimum, two attributes: shapeType, points _
+A _Shape object has, at a minimum, two attributes: shapeType, points
 
 If the _Shape instance contains a polygon a “parts” attribute will appear.
 This attribute contains the index in the point list of the beginning of a
