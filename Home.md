@@ -147,32 +147,34 @@ Each shape record contains the following attributes:
     'shapeType'
 
   * shapeType: an integer representing the type of shape as defined by the shapefile specification. 
+
     
-    >>> shapes[3].shapeType
-    5
+        >>> shapes[3].shapeType
+        5
 
   * bbox: If the shape type contains multiple points this tuple describes the lower left (x,y) coordinate and upper right corner coordinate creating a complete box around the points. If the shapeType is a Null (shapeType == 0) then an AttributeError is raised. 
+
     
-    >>> # Get the bounding box of the 4th shape.
-    >>> # Round coordinates to 3 decimal places
-    >>> bbox = shapes[3].bbox
-    >>> ['%.3f' % coord for coord in bbox]
-    ['-122.486', '37.787', '-122.446', '37.811']
+        >>> # Get the bounding box of the 4th shape.
+        >>> # Round coordinates to 3 decimal places
+        >>> bbox = shapes[3].bbox
+        >>> ['%.3f' % coord for coord in bbox]
+        ['-122.486', '37.787', '-122.446', '37.811']
 
   * parts: Parts simply group collections of points into shapes. If the shape record has multiple parts this attribute contains the index of the first point of each part. If there is only one part then a list containing 0 is returned. 
     
-    >>> shapes[3].parts
-    [0]
+        >>> shapes[3].parts
+        [0]
 
   * points: The points attribute contains a list of tuples containing an (x,y) coordinate for each point in the shape. 
     
-    >>> len(shapes[3].points)
-    173
-    >>> # Get the 8th point of the fourth shape
-    >>> # Truncate coordinates to 3 decimal places
-    >>> shape = shapes[3].points[7]
-    >>> ['%.3f' % coord for coord in shape]
-    ['-122.471', '37.787']
+        >>> len(shapes[3].points)
+        173
+        >>> # Get the 8th point of the fourth shape
+        >>> # Truncate coordinates to 3 decimal places
+        >>> shape = shapes[3].points[7]
+        >>> ['%.3f' % coord for coord in shape]
+        ['-122.471', '37.787']
 
 To read a single shape by calling its index use the shape() method. The index
 is the shape's count from 0. So to read the 8th shape record you would use its
