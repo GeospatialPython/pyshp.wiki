@@ -1,0 +1,9 @@
+#summary Information about map projections, shapefiles and python.
+
+= Map Projections, Shapefiles, and Python=
+
+This page is a marker for information about map projections for non-GIS programmers.
+
+[http://geospatialpython.com/2011/09/map-projections.html Python Map Projection Resources]
+
+[http://code.google.com/p/pyshp/wiki/CreatePRJfiles Create .prj files in Python]
