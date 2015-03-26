@@ -253,7 +253,7 @@ fields are the blockgroup id and the 1990 population count of that San
 Francisco blockgroup:
 
     
-    >>> records[3][1:3]
+    >>> records(3)[1:3]
     ['060750601001', 4715]
 
 To read a single record call the record() method with the record's index:
