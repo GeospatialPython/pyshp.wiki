@@ -15,7 +15,7 @@
       * File Names 
       * Saving to File-Like Objects 
     * Editing Shapefiles 
-    * Python __geo_interface__
+    * Python \__geo_interface__
 
 # Overview
 
@@ -574,11 +574,11 @@ Remove the last shape in the polygon shapefile.
     >>> e.delete(-1)
     >>> e.save('shapefiles/test/polygon')
 
-## Python __geo_interface__
+## Python \__geo_interface__
 
-The Python __geo_interface__ convention provides a data interchange interface
+The Python \__geo_interface__ convention provides a data interchange interface
 among geospatial Python libraries. The interface returns data as GeoJSON. More
-information on the __geo_interface__ protocol can be found at: [https://gist.g
+information on the \__geo_interface__ protocol can be found at: [https://gist.g
 ithub.com/sgillies/2217756](https://gist.github.com/sgillies/2217756). More
 information on GeoJSON is available at
 [http://geojson.org](http://geojson.org)
